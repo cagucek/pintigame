@@ -1,1 +1,1 @@
-# pintigame
+Pintigame.com - Resmi Uygulaması
